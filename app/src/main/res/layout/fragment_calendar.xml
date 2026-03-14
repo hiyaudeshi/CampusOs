@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calendar"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Holidays, extra classes &amp; exams"
+            android:textSize="13sp"
+            android:textColor="@color/text_mid"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Holidays Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HOLIDAYS"
+            android:textSize="10sp"
+            android:textColor="@color/text_light"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="10dp" />
+
+        <!-- EP 22, 23 — ListView for Holidays -->
+        <ListView
+            android:id="@+id/lv_holidays"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:divider="@color/border"
+            android:dividerHeight="1dp"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Extra Classes Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EXTRA CLASSES"
+            android:textSize="10sp"
+            android:textColor="@color/text_light"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="10dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_extra_classes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Exams Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EXAMS"
+            android:textSize="10sp"
+            android:textColor="@color/text_light"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="10dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_exams"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
+
+    </LinearLayout>
+</ScrollView>

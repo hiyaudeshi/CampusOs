@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="white">#FFFFFF</color>
+    <color name="bg">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="border">#E2E8F0</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_mid">#334155</color>
+    <color name="text_light">#94A3B8</color>
+
+    <!-- Semantic -->
+    <color name="green">#16A34A</color>
+    <color name="green_light">#F0FDF4</color>
+    <color name="red">#EF4444</color>
+    <color name="red_light">#FEF2F2</color>
+    <color name="amber">#FBBF24</color>
+    <color name="amber_light">#FFFBEB</color>
+    <color name="blue">#1E3A5F</color>
+    <color name="blue_light">#EFF6FF</color>
+
+    <!-- Bottom Nav -->
+    <color name="nav_selected">#FBBF24</color>
+    <color name="nav_unselected">#94A3B8</color>
+</resources>

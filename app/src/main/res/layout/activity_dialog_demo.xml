@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/gradient_header"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dialog Boxes"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EP 19, 20 — Dialogs &amp; Custom Alerts"
+                android:textColor="#AAAACC"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <!-- Basic Alert Dialog -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BASIC DIALOGS"
+            android:textSize="10sp"
+            android:textColor="@color/text_light"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btn_basic_dialog"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Basic Alert Dialog"
+            android:backgroundTint="@color/text_primary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <Button
+            android:id="@+id/btn_confirm_dialog"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Confirm Dialog (Yes/No)"
+            android:backgroundTint="@color/text_primary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <Button
+            android:id="@+id/btn_list_dialog"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="List Dialog"
+            android:backgroundTint="@color/text_primary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <Button
+            android:id="@+id/btn_single_choice"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="Single Choice Dialog"
+            android:backgroundTint="@color/text_primary"
+            android:textColor="@color/white"
+            android:layout_marginBottom="20dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <!-- Custom Alert -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CUSTOM ALERT BOXES — EP 20"
+            android:textSize="10sp"
+            android:textColor="@color/text_light"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="10dp" />
+
+        <Button
+            android:id="@+id/btn_custom_success"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="✅ Custom Success Alert"
+            android:backgroundTint="@color/green"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <Button
+            android:id="@+id/btn_custom_warning"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="⚠️ Custom Warning Alert"
+            android:backgroundTint="@color/amber"
+            android:textColor="@color/white"
+            android:layout_marginBottom="8dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <Button
+            android:id="@+id/btn_custom_danger"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="❌ Custom Danger Alert"
+            android:backgroundTint="@color/red"
+            android:textColor="@color/white"
+            android:layout_marginBottom="20dp"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <!-- Result -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="@color/surface"
+            app:cardElevation="1dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+            <TextView
+                android:id="@+id/tv_dialog_result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:text="Dialog result will appear here..."
+                android:textColor="@color/text_mid"
+                android:textSize="13sp" />
+        </androidx.cardview.widget.CardView>
+
+        <Button
+            android:id="@+id/btn_dialog_back"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="← Back"
+            android:backgroundTint="@color/surface"
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="16dp"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
